@@ -1,0 +1,11 @@
+# Original full-resolution downloads (we ship resized JPEGs only)
+/backgrounds/
+/originals/
+
+# Windows-only build helper (PowerShell)
+/tools/make-icons.ps1
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp

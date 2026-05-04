@@ -1,0 +1,10 @@
+[Unit]
+Description=Rotate Half-Life: Alyx GRUB background (next boot)
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/halflifealyx-rotate.sh
+
+[Install]
+WantedBy=multi-user.target

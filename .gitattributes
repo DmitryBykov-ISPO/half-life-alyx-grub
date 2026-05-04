@@ -1,0 +1,11 @@
+# Shell scripts must keep LF line endings even when committed from Windows
+*.sh text eol=lf
+
+# Theme config — also LF (GRUB parses it)
+*.txt text eol=lf
+
+# Binary files (don't normalize)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.svg text eol=lf

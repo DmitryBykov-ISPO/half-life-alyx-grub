@@ -1,0 +1,67 @@
+# Half-Life: Alyx GRUB Theme
+# Inspired by Valve's Half-Life: Alyx (City 17 / Combine)
+# Palette: cobalt #1E5BB8, hazard yellow #F0AA00, dark steel #1A1F25
+
+# ==== Background ====
+# This filename is set by install.sh based on detected screen resolution.
+desktop-image: "background.jpg"
+desktop-color: "#1A1F25"
+
+# ==== Top title (small, classy) ====
+title-text: ""
+title-font: "DejaVu Sans Bold 18"
+title-color: "#1E5BB8"
+
+# ==== Boot menu (centered, lower half so wallpaper art stays visible above) ====
++ boot_menu {
+    left = 50%-360
+    top = 50%
+    width = 720
+    height = 45%
+
+    item_font = "DejaVu Sans Bold 18"
+    item_color = "#A0A8B0"
+    selected_item_font = "DejaVu Sans Bold 18"
+    selected_item_color = "#F0AA00"
+
+    icon_width = 44
+    icon_height = 44
+    item_icon_space = 16
+
+    item_height = 56
+    item_padding = 8
+    item_spacing = 4
+
+    # Selected-item background uses 9-patch from select_*.png
+    selected_item_pixmap_style = "select_*.png"
+
+    # Scrollbar (rarely visible — usually only 3-4 entries)
+    scrollbar = false
+}
+
+# ==== Boot prompt (the line "Press Enter to boot...") ====
++ label {
+    top = 100%-90
+    left = 0
+    width = 100%
+    align = "center"
+    color = "#C8C8C8"
+    font = "DejaVu Sans 14"
+    text = "@KEYMAP_SHORT@"
+}
+
+# ==== Countdown progress bar ====
++ progress_bar {
+    id = "__timeout__"
+    left = 50%-200
+    top = 100%-50
+    width = 400
+    height = 18
+    show_text = true
+    font = "DejaVu Sans 12"
+    text_color = "#FFFFFF"
+    fg_color = "#F0AA00"
+    bg_color = "#1A1F25"
+    border_color = "#1E5BB8"
+    text = "@TIMEOUT_NOTIFICATION_LONG@"
+}
